@@ -1,0 +1,3 @@
+è stata eliminato l'ulitmo snapshot ed è stato restorato il penultimo snapshot
+ovvero Add Navbar Bootstrap, inoltre il file traccia.txt è stato eliminato completamente
+dato che è stato creato successivamente allo snapshot restorato
